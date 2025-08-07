@@ -12,8 +12,7 @@ Este projeto utiliza um ambiente virtual para isolar as dependências. Siga os p
 1. **Clone o repositório (caso ainda não tenha feito):**
 
 ```bash
-git clone https://github.com/usuario/seu-projeto.git
-cd seu-projeto
+git clone https://github.com/Ana-ovidio/statistical_lib_lncc.git
 ```
 
 2. **Crie um ambiente virtual:**
